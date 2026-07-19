@@ -22,7 +22,7 @@ rows = cursor.fetchall()
 
 # checking the data is avalable in table or not
 if not rows:
-    print("డేటాబేస్‌లో పుస్తకాలు ఏవీ లేవు.")
+    print("book is not avalible")
 else:
     for row in rows:
         print(f"ID: {row[0]}, Book: {row[1]}, Author: {row[2]}")
